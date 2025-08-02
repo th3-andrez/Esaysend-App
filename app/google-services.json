@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "337359422647",
+    "project_id": "easysend-26199",
+    "storage_bucket": "easysend-26199.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:337359422647:android:b87fb5dc0a93a83551f932",
+        "android_client_info": {
+          "package_name": "com.example.easysend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3l1PfCsGcV6RNajgSJ6wgsx8y4Spk5bw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
